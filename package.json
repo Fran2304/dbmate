@@ -1,0 +1,17 @@
+{
+  "name": "db_migration",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "migrate:save": "dbmate new",
+    "migrate:up": "dbmate --env-file .env -- migrate up",
+    "migrate:status": "dbmate --env-file .env -- status"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "dbmate": "^2.28.0"
+  }
+}
